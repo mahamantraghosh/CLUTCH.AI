@@ -1,0 +1,6 @@
+{
+  "name": "CLUTCH.AI",
+  "description": "The ultimate emergency companion and all-rounder dashboard. Integrates real-time 10-minute grocery delivery from Blinkit/Instamart hubs with live tracking, AI-prioritized schedule trackers (with detailed charts), Google Calendar, and unread Gmail task extractors to secure success under extreme pressure.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
